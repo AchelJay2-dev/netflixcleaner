@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Écran et clapet">
+  <rect x="8" y="10" width="48" height="34" rx="5" fill="#101b2d" stroke="#c58b57" stroke-width="3"/>
+  <path d="M15 44h34l11 10H4z" fill="#101b2d" stroke="#c58b57" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M22 44 32 34l10 10" fill="none" stroke="#c58b57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

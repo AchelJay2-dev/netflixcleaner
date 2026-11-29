@@ -1,0 +1,8 @@
+fixtures/
+.superpowers/
+.playwright-mcp/
+node_modules/
+_sauvegardes/
+dist/
+graphify-out/
+.remember/

@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font: 14px/1.5 system-ui, sans-serif;
+  color: #182337;
+  background: #f4f1ec;
+}
+
+body {
+  width: 360px;
+  max-height: 600px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 18px;
+  background: linear-gradient(145deg, #f8f6f2, #ece8e1);
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #d8cfc3;
+}
+
+.app-header img {
+  flex: none;
+}
+
+h1 {
+  margin: 0;
+  color: #101b2d;
+  font-size: 19px;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+#message {
+  margin: 12px 0;
+  color: #354258;
+}
+
+#profiles:empty {
+  display: none;
+}
+
+#message:empty {
+  margin: 0;
+}
+
+section {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #e0d8ce;
+  border-radius: 10px;
+  background: #fffdfa;
+  box-shadow: 0 2px 8px rgb(16 27 45 / 6%);
+}
+
+h2 {
+  margin: 0 0 6px;
+  color: #182337;
+  font-size: 14px;
+}
+
+section p {
+  margin: 4px 0;
+  color: #4d5869;
+  overflow-wrap: anywhere;
+}
+
+ul {
+  margin: 7px 0 0;
+  padding-left: 20px;
+}
+
+li {
+  margin: 4px 0;
+  color: #303c50;
+  overflow-wrap: anywhere;
+}
+
+:focus-visible {
+  outline: 3px solid #a65f2b;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
